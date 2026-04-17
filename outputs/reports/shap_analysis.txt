@@ -1,0 +1,26 @@
+============================================================
+SHAP ANALYSIS REPORT
+============================================================
+
+TOP 15 MOST IMPORTANT FEATURES:
+----------------------------------------
+manager_score: 0.1398
+peer_feedback_score: 0.0949
+code_review_score: 0.0888
+certifications_count: 0.0564
+avg_task_delay_days: 0.0485
+bug_count: 0.0304
+training_hours: 0.0280
+unplanned_absences: 0.0273
+sick_days: 0.0270
+on_time_delivery_rate: 0.0242
+projects_completed: 0.0206
+avg_login_hours: 0.0044
+efficiency_score: 0.0044
+hackathons_participated: 0.0042
+job_level: 0.0035
+
+
+============================================================
+INTERPRETATION GUIDE
+============================================================
